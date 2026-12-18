@@ -45,11 +45,11 @@ The experience combines a restrained midnight-navy and executive-gold visual lan
 
 ## 🧭 Visual showcase
 
-### Corporate homepage — desktop
+### Corporate homepage — desktop (historical capture)
 
 <a href="public/verification_screens/home_fullpage_1440.png"><img src="public/verification_screens/home_fullpage_1440.png" width="100%" alt="Captured Destria Group corporate homepage on a desktop viewport" /></a>
 
-### Responsive experience
+### Responsive experience (historical captures)
 
 <table>
 <tr>
@@ -149,7 +149,7 @@ npm run build
 | Platinum | `#F5F7FA` | Light sections |
 | Typography | Montserrat / JetBrains Mono | Brand text / technical labels |
 
-The **approved artwork** is the circular `DG` seal supplied separately by the project owner. See [BRANDING.md](docs/BRANDING.md) for the exact-source asset replacement protocol. Portfolio illustrations are conceptual and must not substitute for the official corporate seal.
+The **approved artwork** is the circular `DG` seal supplied by the project owner, preserved as the [original WebP](public/images/branding/destria-group-original.webp) and [pixel-identical PNG](public/images/branding/destria-official-logo.png). See [BRANDING.md](docs/BRANDING.md) for the asset integrity, responsive usage, and cache-versioned deployment details. Portfolio illustrations are conceptual and must not substitute for the official corporate seal.
 
 ## 🔐 Governance and security boundaries
 

@@ -22,10 +22,10 @@ export const Footer: React.FC<{ onOpenAuth: () => void }> = ({ onOpenAuth }) => 
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <img
-                src={assetUrl('/images/branding/destria-official-logo.png')}
+                src={assetUrl('/images/branding/destria-official-logo.png?v=e200cc191a93')}
                 alt="DESTRIA GROUP INC."
                 referrerPolicy="no-referrer"
-                className="h-10 w-auto object-contain brightness-110"
+                className="h-14 w-14 shrink-0 object-contain"
               />
               <div>
                 <span className="font-bold text-base tracking-tight text-white block">

@@ -41,10 +41,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuth }) => {
             className="flex items-center gap-3 shrink-0 text-left focus:outline-none group cursor-pointer"
           >
             <img
-              src={assetUrl('/images/branding/destria-official-logo.png')}
+              src={assetUrl('/images/branding/destria-official-logo.png?v=e200cc191a93')}
               alt="DESTRIA GROUP INC."
               referrerPolicy="no-referrer"
-              className="h-10 w-auto object-contain transition-transform group-hover:scale-105"
+              className="h-12 w-12 shrink-0 object-contain transition-transform group-hover:scale-105"
             />
             <div className="hidden sm:block">
               <span className="text-base font-bold tracking-tight text-[#101D35] block leading-tight">

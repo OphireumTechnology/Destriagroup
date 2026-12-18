@@ -360,10 +360,10 @@ export const HomePage: React.FC<{ onOpenAuth: () => void }> = ({ onOpenAuth }) =
                 <div className="lg:col-span-7 space-y-6">
                   <div className="flex items-center gap-4">
                     <img
-                      src={assetUrl('/images/branding/destria-official-logo.png')}
+                      src={assetUrl('/images/branding/destria-official-logo.png?v=e200cc191a93')}
                       alt="DESTRIA GROUP INC. Official Logo"
                       referrerPolicy="no-referrer"
-                      className="h-14 w-auto object-contain shrink-0"
+                      className="h-16 w-16 object-contain shrink-0"
                     />
                     <div>
                       <h3 className="text-xl font-extrabold text-[#101D35] tracking-tight">

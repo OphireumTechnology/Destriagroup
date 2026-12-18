@@ -5,7 +5,7 @@
 - **Company:** DESTRIA GROUP INC.
 - **Web:** https://destriagroup.com/
 - **Repository:** https://github.com/OphireumTechnology/Destriagroup
-- **Approved image from project owner:** `DestriaGrouplogo(1).webp`, 1254 × 1254 pixels, RGBA.
+- **Approved image from project owner:** `DestriaGrouplogo.webp`, 1254 × 1254 pixels, RGBA.
 - **Artwork:** circular midnight-navy corporate seal with executive-gold double border, interlocking **DG** monogram, **DESTRIA** at top, **GROUP INC.** at bottom.
 - **Design rule:** The artwork must not be recreated, recolored, re-lettered, replaced with DT/DTI, stretched or clipped.
 
@@ -18,14 +18,15 @@ The inspected code references the single canonical existing asset:
 `public/images/branding/destria-official-logo.png`
 
 Known references:
-- `index.html` favicon.
+- `index.html` favicon, Apple touch icon and social preview.
 - `src/components/common/Header.tsx` corporate navigation.
 - `src/components/common/Footer.tsx` footer lockup.
 - `src/components/public/HomePage.tsx` homepage content.
 - `src/components/portal/CommandCenterLayout.tsx` enterprise workspace.
+- `src/components/portal/AuthModal.tsx` sign-in screen.
 - `src/utils/assetPath.ts` constructs base-aware public resource paths.
 
-**Important:** Updating the README does not overwrite that PNG. A correct **binary upload** is required to replace the actual website artwork.
+**Implementation:** The canonical PNG and legacy `public/media/branding/destria-official-logo.png` path contain the exact approved PNG. All five application references now use a cache-versioned URL; the browser and touch icons are derived from the same artwork.
 
 ## Asset migration — production checklist
 
@@ -40,17 +41,13 @@ Known references:
 9. Confirm accessibility text is descriptive and decorative instances have appropriate empty alt text when accompanying text repeats the name.
 10. Run `npm run lint`, `npm run build`, review responsive screenshots, and verify deployment.
 
-## Proposed additional production assets
+## Production brand assets
 
 ```text
 public/images/branding/
   destria-official-logo.png         # Canonical backwards-compatible path
   destria-group-original.webp      # Byte-exact user supplied source
-  destria-group-1024.png
-  destria-group-512.png
-  destria-group-192.png
   destria-group-32.png
-  favicon.ico
   apple-touch-icon.png
 ```
 
@@ -81,10 +78,11 @@ Retain a SHA-256 digest of the uploaded original and derivative metadata in the 
 
 Do not modify historic signed corporate documents, unrelated brands, authentication code or production database records.
 
-## Release status
+## Brand release — 2026-12-18
 
-- **README and animated showcase:** added to source control.
-- **Original brand binary replacement:** not completed by documentation changes; confirm the exact image's GitHub blob and new file SHA before calling it done.
-- **Website verification:** must be performed against the deployed site.
-
-An authorized maintainer can use the supplied replacement asset bundle and push it using a binary-capable Git workflow. Update this document after the binary commit and live verification.
+- README and animated portfolio showcase retained.
+- Original WebP preserved byte-for-byte; SHA-256: `1f87fefb11e0776f68edb87f9f636de6ee7f581ee09aa8cb7a91abcb3151a14b`.
+- Canonical PNG is a 1254 × 1254 RGBA conversion, pixel-identical to the decoded source. SHA-256: `4f54638217f0767bf15af5bae2b035162f2769c5064ed2a3c66eade42aba32ad`. Git blob: `e200cc191a9346993f2afdaadb8fd87002ad91b5`.
+- Five application logo placements use version `e200cc191a93`; the legacy branding PNG matches the canonical file.
+- The favicon and Apple touch icon are derived from the approved artwork; brightness adjustments removed from logo placements.
+- Build and live website verification remain required after this source update. Check the Pages deployment and the actual rendered website before reporting production completion.

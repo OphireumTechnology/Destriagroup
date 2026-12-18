@@ -66,10 +66,10 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 
           <div className="flex items-center gap-3 mb-2">
             <img
-              src={assetUrl('/images/branding/destria-official-logo.png')}
+              src={assetUrl('/images/branding/destria-official-logo.png?v=e200cc191a93')}
               alt="DESTRIA Logo"
               referrerPolicy="no-referrer"
-              className="h-8 w-auto object-contain brightness-110"
+              className="h-10 w-10 shrink-0 object-contain"
             />
             <span className="font-bold text-sm tracking-wide text-white">
               DESTRIA ENTERPRISE

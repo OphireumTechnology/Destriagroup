@@ -94,10 +94,10 @@ export const CommandCenterLayout: React.FC = () => {
 
               <div className="flex items-center gap-3">
                 <img
-                  src={assetUrl('/images/branding/destria-official-logo.png')}
+                  src={assetUrl('/images/branding/destria-official-logo.png?v=e200cc191a93')}
                   alt="DESTRIA Logo"
                   referrerPolicy="no-referrer"
-                  className="h-8 w-auto object-contain brightness-110"
+                  className="h-10 w-10 shrink-0 object-contain"
                 />
                 <div className="hidden sm:block">
                   <span className="font-bold text-sm tracking-tight text-white block leading-tight">

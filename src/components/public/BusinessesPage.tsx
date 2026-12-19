@@ -56,16 +56,57 @@ export const BusinessesPage: React.FC = () => {
           </p>
         </div>
 
-        {/* Portfolio Architecture & Interconnected Industries Visual */}
-        <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-900 aspect-[21/9] sm:aspect-[16/7]">
-          <img
-            src={assetUrl('/images/corporate/destria_enterprise_portfolio.svg')}
-            alt="Destria Group Inc. branded conceptual enterprise campus illustration connecting renewable energy, advanced manufacturing and logistics"
-            referrerPolicy="no-referrer"
-            className="w-full h-full object-cover object-center"
-            loading="eager"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0A1324]/60 via-transparent to-transparent pointer-events-none" />
+        {/* Luxury enterprise technology showcase — conceptual, not live telemetry */}
+        <div className="relative isolate overflow-hidden rounded-2xl border border-[#C5A46D]/30 bg-[#081321] shadow-xl">
+          <style>{`
+            @keyframes dg-flow { to { stroke-dashoffset: -120; } }
+            @keyframes dg-orbit { to { transform: rotate(360deg); } }
+            @keyframes dg-pulse { 0%,100% { opacity:.35; } 50% { opacity:1; } }
+            @keyframes dg-drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+            .dg-flow { animation: dg-flow 8s linear infinite; }
+            .dg-orbit { transform-origin: 600px 220px; animation: dg-orbit 38s linear infinite; }
+            .dg-pulse { animation: dg-pulse 4s ease-in-out infinite; }
+            .dg-drift { animation: dg-drift 7s ease-in-out infinite; }
+            @media (prefers-reduced-motion: reduce) { .dg-flow,.dg-orbit,.dg-pulse,.dg-drift { animation:none !important; } }
+          `}</style>
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_45%,#203b52_0%,#081321_70%)]" />
+          <div className="relative grid items-center lg:grid-cols-[0.8fr_1.2fr]">
+            <div className="relative z-10 px-7 pt-9 pb-2 sm:px-12 lg:py-16">
+              <img src={assetUrl('/images/branding/destria-official-logo.png')} alt="" className="h-16 w-16 object-contain mb-6" />
+              <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#C5A46D]">DESTRIA GROUP INC.</p>
+              <h2 className="mt-4 text-3xl sm:text-4xl font-light tracking-tight text-white leading-tight">Connected enterprise.<br/><span className="text-[#E2CE9E]">Intelligent growth.</span></h2>
+              <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-300">A vision of interconnected industry, intelligent infrastructure and strategic capital.</p>
+              <div className="mt-7 h-px w-20 bg-gradient-to-r from-[#C5A46D] to-transparent" />
+              <p className="mt-4 text-[10px] tracking-widest uppercase text-slate-400">Conceptual technology visualization</p>
+            </div>
+            <svg viewBox="250 0 700 440" className="relative w-full h-auto min-w-0" role="img" aria-label="Animated conceptual Destria enterprise network connecting manufacturing, clean energy, logistics and strategic capital">
+              <defs>
+                <radialGradient id="dg-core"><stop stopColor="#38536b"/><stop offset="1" stopColor="#0b192b"/></radialGradient>
+                <linearGradient id="dg-gold"><stop stopColor="#80643e"/><stop offset=".5" stopColor="#f2d9a5"/><stop offset="1" stopColor="#a88752"/></linearGradient>
+                <pattern id="dg-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b5c8da" strokeOpacity=".07"/></pattern>
+              </defs>
+              <rect x="250" width="700" height="440" fill="url(#dg-grid)"/>
+              <g fill="none" stroke="#C5A46D">
+                <ellipse cx="600" cy="220" rx="255" ry="150" opacity=".14"/>
+                <ellipse cx="600" cy="220" rx="205" ry="118" opacity=".25"/>
+                <circle cx="600" cy="220" r="105" opacity=".3"/>
+                <g className="dg-orbit"><circle cx="600" cy="220" r="122" strokeDasharray="2 15" opacity=".65"/><circle cx="722" cy="220" r="4" fill="#E2CE9E"/></g>
+              </g>
+              {[[390,100],[810,100],[390,340],[810,340]].map(([x,y],i)=><g key={i}>
+                <path d={`M600 220 Q${x} 220 ${x} ${y}`} fill="none" stroke="#C5A46D" strokeOpacity=".25" strokeWidth="1.5"/>
+                <path d={`M600 220 Q${x} 220 ${x} ${y}`} fill="none" stroke="#E2CE9E" strokeWidth="2" strokeDasharray="5 35" className="dg-flow" style={{animationDelay:`${i*-2}s`}}/>
+                <g className="dg-drift" style={{animationDelay:`${i*-1.5}s`}}>
+                  <rect x={x-68} y={y-35} width="136" height="70" rx="10" fill="#102338" stroke="#C5A46D" strokeOpacity=".55"/>
+                  <circle cx={x} cy={y-12} r="5" fill="#E2CE9E" className="dg-pulse"/>
+                  <text x={x} y={y+13} textAnchor="middle" fill="#e7edf3" fontSize="12" fontFamily="system-ui,sans-serif">{['Manufacturing','Clean energy','Logistics','Strategic capital'][i]}</text>
+                </g>
+              </g>)}
+              <circle cx="600" cy="220" r="78" fill="url(#dg-core)" stroke="url(#dg-gold)" strokeWidth="2"/>
+              <circle cx="600" cy="220" r="68" fill="none" stroke="#C5A46D" strokeOpacity=".35"/>
+              <text x="600" y="215" textAnchor="middle" fill="#E2CE9E" fontFamily="Georgia,serif" fontSize="39">DG</text>
+              <text x="600" y="242" textAnchor="middle" fill="#f1f5f9" fontSize="10" letterSpacing="3">DESTRIA</text>
+            </svg>
+          </div>
         </div>
 
         {/* Capital Allocation & Subsidiary Oversight Diagram */}

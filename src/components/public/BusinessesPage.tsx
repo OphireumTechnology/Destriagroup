@@ -59,8 +59,8 @@ export const BusinessesPage: React.FC = () => {
         {/* Portfolio Architecture & Interconnected Industries Visual */}
         <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-900 aspect-[21/9] sm:aspect-[16/7]">
           <img
-            src={assetUrl('/images/corporate/businesses_portfolio_network.jpg')}
-            alt="Interconnected Industrial Enterprises, Clean Energy, and Manufacturing Network"
+            src={assetUrl('/images/corporate/destria_enterprise_portfolio.svg')}
+            alt="Destria Group Inc. branded conceptual enterprise campus illustration connecting renewable energy, advanced manufacturing and logistics"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover object-center"
             loading="eager"
